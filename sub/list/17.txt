@@ -175,16 +175,6 @@
   - {name: NL_speednode_0022, server: 84.17.47.124, port: 9002, type: http, tls: true, skip-cert-verify: false}
   - {name: NN_speednode_0023, server: usgp1-cdn-route.couldflare-cdn.com, port: 443, type: http, username: mrwdfNTD8M79LCukCieldrqZWqs=, password: exaxgqkKkd0TAMrCxeonWg==, tls: true, skip-cert-verify: false}
   - {name: RO_speednode_0024, server: 193.176.84.24, port: 9002, type: http, password: None, tls: true, skip-cert-verify: false}
-  - {name: CN_45, server: sclass-01.catcat321.com, port: 20114, type: trojan, password: 7ad79fc1-d708-45cb-8bfc-a3cbe1400957, sni: hk.catxstar.com, skip-cert-verify: false}
-  - {name: 🇩🇪 德国 | DEU, server: 47.254.143.169, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=}
-  - {name: 🇩🇪 德国 | DEU 2, server: 8.211.50.195, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=}
-  - {name: 🇭🇰 香港 | HKG 2, server: 47.244.120.197, port: 23026, type: vmess, uuid: b9de1bc9-baa7-41ac-86f7-ccd59695cb21, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /arki, headers: {Host: 47.244.120.197}}}
-  - {name: 🇭🇰 香港 | HKG 3, server: 47.244.120.197, port: 36703, type: vmess, uuid: 45b83519-9c4f-4052-a11b-02e017b636d4, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /arki}}
-  - {name: 🇭🇰 香港 | HKG 4, server: 47.86.90.31, port: 443, type: vmess, uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: bywxdhirqkjj8xaz.v.3dns.vip, network: ws, ws-opts: {path: /ws-vmess, headers: {Host: bywxdhirqkjj8xaz.v.3dns.vip}}}
-  - {name: 🇮🇹 意大利 | ITA 8, server: 202.50.253.81, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
-  - {name: 🇯🇵 日本 | JPN, server: qlql-b.catcat321.com, port: 20082, type: trojan, password: 086d7ac4-72c9-46e6-bd40-c925715ceb88, sni: hk.catxstar.com, skip-cert-verify: false}
-  - {name: 🇳🇱 荷兰 | NLD, server: 77.221.132.206, port: 24759, type: ss, cipher: chacha20-ietf-poly1305, password: hCgbUnMaoAfSgvE8IKdnGu}
-  - {name: 🇸🇬 新加坡 | SGP, server: 173.234.15.84, port: 48994, type: trojan, password: Z5lvhmLqSc, sni: m.microsoft.com, skip-cert-verify: false}
-  - {name: 🇸🇬 新加坡 | SGP 2, server: matrix.phonicsindia.mobi, port: 48994, type: trojan, password: Z5lvhmLqSc, sni: m.microsoft.com, skip-cert-verify: false}
-  - {name: 🇺🇸 ProxyPool | 🇺🇸 美国 | USA 5, server: 172.245.106.236, port: 23567, type: vmess, uuid: 94b804fa-f7f0-4105-9544-ec667c876bee, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: http, http-opts: {method: GET, path: [/x], headers: {Host: [down-cdn.dingtalk.com]}}}
-  - {name: 🇺🇸 美国 | USA 6, server: 172.245.106.236, port: 52080, type: vmess, uuid: 069b590d-895b-4707-bf71-7c204c3f6e77, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: http, http-opts: {method: GET, path: [/x], headers: {Host: [down-cdn.dingtalk.com]}}}
+  - {name: 🇩🇪 德国 | DEU 2, server: 47.254.171.1, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=}
+  - {name: 🇭🇰 香港 | HKG 21, server: continent-urw-caribbean-respective.trycloudflare.com, port: 443, type: vmess, uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: continent-urw-caribbean-respective.trycloudflare.com, network: ws, ws-opts: {path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm, headers: {Host: continent-urw-caribbean-respective.trycloudflare.com}}}
+  - {name: 🇭🇰 香港 | HKG 23, server: 47.244.120.197, port: 36703, type: vmess, uuid: 45b83519-9c4f-4052-a11b-02e017b636d4, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /arki}}
