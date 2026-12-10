@@ -116,14 +116,9 @@
   - {name: NL_speednode_0022, server: 84.17.47.124, port: 9002, type: http, tls: true, skip-cert-verify: false}
   - {name: NN_speednode_0023, server: usgp1-cdn-route.couldflare-cdn.com, port: 443, type: http, username: mrwdfNTD8M79LCukCieldrqZWqs=, password: exaxgqkKkd0TAMrCxeonWg==, tls: true, skip-cert-verify: false}
   - {name: RO_speednode_0024, server: 193.176.84.24, port: 9002, type: http, password: None, tls: true, skip-cert-verify: false}
-  - {name: 🇮🇹 意大利 | ITA, server: 202.50.253.27, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
-  - {name: 🇮🇹 意大利 | ITA 2, server: 202.50.253.45, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
-  - {name: 🇮🇹 意大利 | ITA 3, server: 202.50.253.72, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
-  - {name: 🇮🇹 意大利 | ITA 4, server: 202.50.253.63, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
-  - {name: 🇮🇹 意大利 | ITA 6, server: 202.50.253.54, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
-  - {name: 🇯🇵 日本 | JPN 3, server: 7eha643-g03.jp06-jz-vm0.entry.fr0528.art, port: 28785, type: vmess, uuid: 6fca235b-21ff-31c4-a7af-c97ccefcd79f, alterId: 1, cipher: auto, tls: true, skip-cert-verify: false}
-  - {name: 🇯🇵 日本 | JPN 4, server: nmhalp3-g03.jp04-1d-vm0.entry.fr0528.art, port: 446, type: vmess, uuid: 6fca235b-21ff-31c4-a7af-c97ccefcd79f, alterId: 1, cipher: auto, tls: false, skip-cert-verify: false}
-  - {name: 🇯🇵 日本 | JPN 6, server: sthgj43-g03.jp01-nn-vm0.entry.fr0528.art, port: 21583, type: vmess, uuid: 6fca235b-21ff-31c4-a7af-c97ccefcd79f, alterId: 1, cipher: auto, tls: true, skip-cert-verify: false}
-  - {name: 🇯🇵 日本 | JPN 7, server: newaj43-g03.jp02-e3-vm0.entry.fr0528.art, port: 11775, type: vmess, uuid: 6fca235b-21ff-31c4-a7af-c97ccefcd79f, alterId: 1, cipher: auto, tls: false, skip-cert-verify: false}
-  - {name: 🇺🇸 美国 | USA 3, server: 204.12.225.226, port: 443, type: vmess, uuid: ee716238-0808-4db5-a6be-145dab475114, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: avgobeat.org, network: ws, ws-opts: {path: /linkvws, headers: {Host: avgobeat.org}}}
-  - {name: 🇺🇸 美国 | USA 13, server: 172.245.106.236, port: 52080, type: vmess, uuid: 069b590d-895b-4707-bf71-7c204c3f6e77, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: http, http-opts: {method: GET, path: [/x], headers: {Host: [down-cdn.dingtalk.com]}}}
+  - {name: 🇩🇪 德国 | DEU 2, server: 47.254.148.169, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=}
+  - {name: 🇩🇪 德国 | DEU 3, server: 47.254.149.88, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=}
+  - {name: 🇮🇹 意大利 | ITA 3, server: 202.50.253.63, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+  - {name: 🇨🇳 ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN, server: ddrr2.tube-cat.com, port: 25476, type: trojan, password: ca71cf46-cebd-42f1-8c1f-42f60dac6246, sni: r.KR3.cat.bilibili.com, skip-cert-verify: false}
+  - {name: 🇺🇸 美国 | USA 17, server: 202.50.253.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+  - {name: 🇺🇸 美国 | USA 33, server: 202.50.253.45, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
