@@ -154,9 +154,6 @@
   - {name: NL_speednode_0022, server: 84.17.47.124, port: 9002, type: http, tls: true, skip-cert-verify: false}
   - {name: NN_speednode_0023, server: usgp1-cdn-route.couldflare-cdn.com, port: 443, type: http, username: mrwdfNTD8M79LCukCieldrqZWqs=, password: exaxgqkKkd0TAMrCxeonWg==, tls: true, skip-cert-verify: false}
   - {name: RO_speednode_0024, server: 193.176.84.24, port: 9002, type: http, password: None, tls: true, skip-cert-verify: false}
-  - {name: 🇩🇪 德国 | DEU 6, server: sclass-c2.catcat321.com, port: 20003, type: trojan, password: ca71cf46-cebd-42f1-8c1f-42f60dac6246, sni: hk.catxstar.com, skip-cert-verify: false}
-  - {name: 🇭🇰 ProxyPool | 🇭🇰 香港 | HKG 2, server: 47.242.116.137, port: 10612, type: ss, cipher: aes-256-gcm, password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=}
-  - {name: 🇮🇹 意大利 | ITA 5, server: 202.50.253.81, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
-  - {name: 🇯🇵 日本 | JPN 3, server: 116.206.92.180, port: 443, type: vmess, uuid: a7e26545-0fb8-4d50-94bc-3740d57a33e8, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false}
-  - {name: 🇺🇸 美国 | USA 11, server: ssr2.762988.xyz, port: 33336, type: ssr, cipher: chacha20-ietf, password: dongtaiwang.com, protocol: auth_chain_a, obfs: tls1.2_ticket_auth, protocol-param: "", obfs-param: ""}
-  - {name: 🇺🇸 美国 | USA 13, server: 172.245.106.236, port: 23567, type: vmess, uuid: 94b804fa-f7f0-4105-9544-ec667c876bee, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: http, http-opts: {method: GET, path: [/x], headers: {Host: [down-cdn.dingtalk.com]}}}
+  - {name: 🇩🇪 德国 | DEU 4, server: sclass-c2.catcat321.com, port: 20003, type: trojan, password: ca71cf46-cebd-42f1-8c1f-42f60dac6246, sni: hk.catxstar.com, skip-cert-verify: false}
+  - {name: 🇭🇰 ProxyPool | 🇭🇰 香港 | HKG 2, server: 47.86.90.31, port: 443, type: vmess, uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: bywxdhirqkjj8xaz.v.3dns.vip, network: ws, ws-opts: {path: /ws-vmess, headers: {Host: bywxdhirqkjj8xaz.v.3dns.vip}}}
+  - {name: 🇮🇹 意大利 | ITA 6, server: 202.50.253.81, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
