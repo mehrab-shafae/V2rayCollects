@@ -1,1 +1,0 @@
-  - {name: 🇺🇸 美国 Xerox, server: sclass-c2.catcat321.com, port: 20003, type: trojan, password: ca71cf46-cebd-42f1-8c1f-42f60dac6246, sni: hk.catxstar.com, skip-cert-verify: false}
