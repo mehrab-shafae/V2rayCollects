@@ -1,3 +1,4 @@
+trojan://qpbw_r_Ykr5EZTGKX3mNZSVTj9liEAL3@186.241.106.5:443?security=tls#%F0%9F%87%BA%F0%9F%87%B8US-186.241.106.5-5302
 trojan://dd04c158-1bac-47cd-99c1-5c4f64796dd5@supersouth.xn--mesv7f5toqlp.club:12004?security=tls#%F0%9F%87%BA%F0%9F%87%B8US-103.224.182.249-0386
 trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@www.wto.org:8443?security=tls&sni=jiangjc.pages.dev&type=ws&path=/&Host=jiangjc.pages.dev#%F0%9F%8F%81RELAY-172.64.146.66-0626
 trojan://790c6741-ea40-4af2-99e5-8eaf193d8acc@159.69.25.32:2053?security=tls&sni=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id&type=ws&path=/tr/xgIpW572ghv1vWk0aW9?ed=2560&Host=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id#%F0%9F%87%A9%F0%9F%87%AADE-159.69.25.32-0627
@@ -258,7 +259,6 @@ trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.4:10824?security=tls#%F
 trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.2:10824?security=tls#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.2-5194
 trojan://cc05b267-2e17-4e73-92f0-2cf603aa5997@146.56.179.67:40005?security=tls#%F0%9F%87%B0%F0%9F%87%B7KR-146.56.179.67-5195
 trojan://38f169d6-d202-4b1b-8db8-e6eb1648f5cf@43.160.197.160:443?security=tls#%F0%9F%87%B8%F0%9F%87%ACSG-43.160.197.160-5301
-trojan://qpbw_r_Ykr5EZTGKX3mNZSVTj9liEAL3@186.241.106.5:443?security=tls#%F0%9F%87%BA%F0%9F%87%B8US-186.241.106.5-5302
 trojan://rtnh-WQg1NoSn3w5Wgvat_w1bbVKXz7n@nl42.x8lab.org:9443?security=tls#%F0%9F%87%B3%F0%9F%87%B1NL-144.31.30.104-5303
 trojan://4bd8ab61-7e87-4ee6-be58-fe14fc62e6c0@ca1.trojanvh.xyz:80?security=tls#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.216-0064
 trojan://f2117e99-9b6e-47fd-b0a9-634a0b15b998@45.64.22.41:443?security=tls&sni=jgw2.gaox.ml#%F0%9F%87%B2%F0%9F%87%B4MO-45.64.22.41-0036
